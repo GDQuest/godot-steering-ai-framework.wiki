@@ -1,0 +1,72 @@
+<!-- Auto-generated from JSON by GDScript docs maker. Do not edit this document directly. -->
+
+# GSTTargetAcceleration #
+
+**Extends:** 
+
+## Description ##
+
+A desired linear and angular amount of acceleration requested by the steering
+ system.
+
+## Properties ##
+
+Type | Name
+ --- | --- 
+Vector3 | linear
+float | angular
+
+## Methods ##
+
+Type | Name
+ --- | --- 
+void | func set_zero() -> void
+void | func add_scaled_accel(accel: GSTTargetAcceleration, scalar: float) -> void
+float | func get_magnitude_squared() -> float
+float | func get_magnitude() -> float
+
+## Property Descriptions ##
+
+
+### linear ###
+
+`var linear: Vector3`
+
+Linear acceleration
+
+### angular ###
+
+`var angular: float`
+
+Angular acceleration
+
+## Method Descriptions ##
+
+
+### set\_zero ###
+
+`func set_zero() -> void`
+
+Sets the linear and angular components to 0.
+ 
+
+### add\_scaled\_accel ###
+
+`func add_scaled_accel(accel: GSTTargetAcceleration, scalar: float) -> void`
+
+Adds `accel`'s components, multiplied by `scalar`, to this one.
+ 
+
+### get\_magnitude\_squared ###
+
+`func get_magnitude_squared() -> float`
+
+Returns the squared magnitude of the linear and angular components.
+ 
+
+### get\_magnitude ###
+
+`func get_magnitude() -> float`
+
+Returns the magnitude of the linear and angular components.
+ 
