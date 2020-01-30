@@ -23,9 +23,8 @@
   - [[GSTCohesion]]
   - [[GSTSeparation]]
 * Combination Behaviors
-  - [[GSTBlend]
+  - [[GSTBlend]]
   - [[GSTPriority]]
-  - [[Indexed A*]]
 * Proximities
   - [[GSTProximity]]
   - [[GSTRadiusProximity]]
