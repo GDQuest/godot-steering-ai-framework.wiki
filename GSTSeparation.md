@@ -23,7 +23,6 @@ float | decay_coefficient
 
 Type | Name
  --- | --- 
-void | func _init(agent: GSTSteeringAgent, proximity: GSTProximity) -> void
 bool | func _report_neighbor(neighbor: GSTSteeringAgent) -> bool
 
 ## Property Descriptions ##
@@ -38,13 +37,9 @@ The coefficient to calculate how fast the separation strength decays with distan
 ## Method Descriptions ##
 
 
-### \_init ###
-
-`func _init(agent: GSTSteeringAgent, proximity: GSTProximity) -> void`
-
 ### \_report\_neighbor ###
 
-`virtual func _report_neighbor(neighbor: GSTSteeringAgent) -> bool`
+`**virtual** func _report_neighbor(neighbor: GSTSteeringAgent) -> bool`
 
 Callback for the proximity to call when finding neighbors. Determines the amount of
  acceleration that `neighbor` imposes based on its distance from the owner agent.

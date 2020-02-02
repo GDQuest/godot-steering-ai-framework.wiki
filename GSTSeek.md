@@ -19,7 +19,6 @@ GSTAgentLocation | target
 
 Type | Name
  --- | --- 
-void | func _init(agent: GSTSteeringAgent, target: GSTAgentLocation) -> void
 
 ## Property Descriptions ##
 
@@ -29,10 +28,3 @@ void | func _init(agent: GSTSteeringAgent, target: GSTAgentLocation) -> void
 `var target: GSTAgentLocation`
 
 The target that the behavior aims to move the agent to.
-
-## Method Descriptions ##
-
-
-### \_init ###
-
-`func _init(agent: GSTSteeringAgent, target: GSTAgentLocation) -> void`

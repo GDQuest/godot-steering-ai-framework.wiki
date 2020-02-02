@@ -18,7 +18,6 @@ GSTProximity | proximity
 
 Type | Name
  --- | --- 
-void | func _init(agent: GSTSteeringAgent, proximity: GSTProximity) -> void
 bool | func _report_neighbor(neighbor: GSTSteeringAgent) -> bool
 
 ## Property Descriptions ##
@@ -33,13 +32,9 @@ Container to find neighbors of the agent and calculate group behavior.
 ## Method Descriptions ##
 
 
-### \_init ###
-
-`func _init(agent: GSTSteeringAgent, proximity: GSTProximity) -> void`
-
 ### \_report\_neighbor ###
 
-`virtual func _report_neighbor(neighbor: GSTSteeringAgent) -> bool`
+`**virtual** func _report_neighbor(neighbor: GSTSteeringAgent) -> bool`
 
 Internal callback for the behavior to define whether or not a member is
  relevant

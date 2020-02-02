@@ -22,7 +22,6 @@ float | time_to_reach
 
 Type | Name
  --- | --- 
-void | func _init(agent: GSTSteeringAgent, target: GSTAgentLocation) -> void
 
 ## Property Descriptions ##
 
@@ -51,10 +50,3 @@ Distance from the target for the agent to begin slowing down.
 `var time_to_reach: float`
 
 Represents the time it takes to change acceleration.
-
-## Method Descriptions ##
-
-
-### \_init ###
-
-`func _init(agent: GSTSteeringAgent, target: GSTAgentLocation) -> void`

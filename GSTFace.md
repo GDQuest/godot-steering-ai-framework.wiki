@@ -13,11 +13,3 @@ Calculates angular acceleration to rotate a target to face its target's
 
 Type | Name
  --- | --- 
-void | func _init(agent: GSTSteeringAgent, target: GSTAgentLocation) -> void
-
-## Method Descriptions ##
-
-
-### \_init ###
-
-`func _init(agent: GSTSteeringAgent, target: GSTAgentLocation) -> void`

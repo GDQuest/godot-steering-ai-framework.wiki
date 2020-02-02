@@ -48,25 +48,21 @@ Angular acceleration
 `func set_zero() -> void`
 
 Sets the linear and angular components to 0.
- 
 
 ### add\_scaled\_accel ###
 
 `func add_scaled_accel(accel: GSTTargetAcceleration, scalar: float) -> void`
 
 Adds `accel`'s components, multiplied by `scalar`, to this one.
- 
 
 ### get\_magnitude\_squared ###
 
 `func get_magnitude_squared() -> float`
 
 Returns the squared magnitude of the linear and angular components.
- 
 
 ### get\_magnitude ###
 
 `func get_magnitude() -> float`
 
 Returns the magnitude of the linear and angular components.
- 

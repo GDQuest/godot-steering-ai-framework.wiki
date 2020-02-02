@@ -20,7 +20,6 @@ float | predict_time_max
 
 Type | Name
  --- | --- 
-void | func _init(agent: GSTSteeringAgent, target: GSTSteeringAgent, predict_time_max: float = 1) -> void
 
 ## Property Descriptions ##
 
@@ -37,10 +36,3 @@ The target agent that the behavior is trying to intercept.
 
 The maximum amount of time in the future the behavior predicts the target's
  location.
-
-## Method Descriptions ##
-
-
-### \_init ###
-
-`func _init(agent: GSTSteeringAgent, target: GSTSteeringAgent, predict_time_max: float = 1) -> void`

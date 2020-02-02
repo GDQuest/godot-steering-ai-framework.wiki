@@ -25,7 +25,6 @@ GSTSteeringAgent | agent
 
 Type | Name
  --- | --- 
-void | func _init(agent: GSTSteeringAgent) -> void
 GSTTargetAcceleration | func calculate_steering(acceleration: GSTTargetAcceleration) -> GSTTargetAcceleration
 
 ## Property Descriptions ##
@@ -46,14 +45,9 @@ The AI agent on which the steering behavior bases its calculations.
 ## Method Descriptions ##
 
 
-### \_init ###
-
-`func _init(agent: GSTSteeringAgent) -> void`
-
 ### calculate\_steering ###
 
 `func calculate_steering(acceleration: GSTTargetAcceleration) -> GSTTargetAcceleration`
 
 Returns the `acceleration` modified with the behavior's desired amount of
  acceleration.
- 

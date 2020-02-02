@@ -20,7 +20,6 @@ float | zero_threshold
 
 Type | Name
  --- | --- 
-void | func _init(agent: GSTSteeringAgent, zero_threshold: float = 0.001) -> void
 void | func add(behavior: GSTSteeringBehavior) -> void
 GSTSteeringBehavior | func get_behavior_at(index: int) -> GSTSteeringBehavior
 
@@ -43,16 +42,11 @@ If a behavior's acceleration is lower than this threshold, the container
 ## Method Descriptions ##
 
 
-### \_init ###
-
-`func _init(agent: GSTSteeringAgent, zero_threshold: float = 0.001) -> void`
-
 ### add ###
 
 `func add(behavior: GSTSteeringBehavior) -> void`
 
 Appends a steering behavior as a child of this container.
- 
 
 ### get\_behavior\_at ###
 
@@ -60,4 +54,3 @@ Appends a steering behavior as a child of this container.
 
 Returns the behavior at the position in the pool referred to by `index`, or
  `null` if no behavior was found.
- 

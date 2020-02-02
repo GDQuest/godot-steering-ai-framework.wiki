@@ -19,7 +19,6 @@ float | radius
 
 Type | Name
  --- | --- 
-void | func _init(agent: GSTSteeringAgent, agents: Array, radius: float) -> void
 int | func _find_neighbors(callback: FuncRef) -> int
 
 ## Property Descriptions ##
@@ -34,15 +33,11 @@ The radius around the owning agent to find neighbors in
 ## Method Descriptions ##
 
 
-### \_init ###
-
-`func _init(agent: GSTSteeringAgent, agents: Array, radius: float) -> void`
-
 ### \_find\_neighbors ###
 
-`virtual func _find_neighbors(callback: FuncRef) -> int`
+`**virtual** func _find_neighbors(callback: FuncRef) -> int`
 
 Returns a number of neighbors based on a `callback` function.
- 
+
  `_find_neighbors` calls `callback` for each agent in the `agents` array that lie within
  the radius around the owning agent and adds one to the count if its `callback` returns true.

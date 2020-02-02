@@ -21,7 +21,6 @@ float | prediction_time
 
 Type | Name
  --- | --- 
-void | func _init(agent: GSTSteeringAgent, path: GSTPath, path_offset: float = 0, prediction_time: float = 0) -> void
 
 ## Property Descriptions ##
 
@@ -50,10 +49,3 @@ Whether to use `GSTArrive` behavior on an open path.
 
 The amount of time in the future to predict the owning agent's position along
  the path. Setting it to 0.0 will force non-predictive path following.
-
-## Method Descriptions ##
-
-
-### \_init ###
-
-`func _init(agent: GSTSteeringAgent, path: GSTPath, path_offset: float = 0, prediction_time: float = 0) -> void`

@@ -13,11 +13,3 @@ Calculates an angular acceleration to match an agent's orientation to its
 
 Type | Name
  --- | --- 
-void | func _init(agent: GSTSteeringAgent) -> void
-
-## Method Descriptions ##
-
-
-### \_init ###
-
-`func _init(agent: GSTSteeringAgent) -> void`

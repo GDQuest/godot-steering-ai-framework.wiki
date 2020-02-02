@@ -12,11 +12,3 @@ Calculates acceleration to take an agent directly away from a target agent.
 
 Type | Name
  --- | --- 
-void | func _init(agent: GSTSteeringAgent, target: GSTAgentLocation) -> void
-
-## Method Descriptions ##
-
-
-### \_init ###
-
-`func _init(agent: GSTSteeringAgent, target: GSTAgentLocation) -> void`
