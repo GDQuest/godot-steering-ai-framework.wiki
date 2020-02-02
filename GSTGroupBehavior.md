@@ -34,7 +34,7 @@ Container to find neighbors of the agent and calculate group behavior.
 
 ### \_report\_neighbor ###
 
-`**virtual** func _report_neighbor(neighbor: GSTSteeringAgent) -> bool`
+> **virtual** func _report_neighbor(neighbor: GSTSteeringAgent) -> bool
 
 Internal callback for the behavior to define whether or not a member is
  relevant

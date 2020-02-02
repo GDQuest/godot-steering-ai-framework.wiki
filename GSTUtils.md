@@ -21,13 +21,13 @@ Vector2 | func angle_to_vector2(angle: float) -> Vector2
 
 ### clampedv3 ###
 
-`**static** func clampedv3(vector: Vector3, limit: float) -> Vector3`
+> **static** func clampedv3(vector: Vector3, limit: float) -> Vector3
 
 Returns the `vector` with its length capped to `limit`.
 
 ### vector3\_to\_angle ###
 
-`**static** func vector3_to_angle(vector: Vector3) -> float`
+> **static** func vector3_to_angle(vector: Vector3) -> float
 
 Returns an angle in radians between the positive X axis and the `vector`.
 
@@ -36,7 +36,7 @@ Returns an angle in radians between the positive X axis and the `vector`.
 
 ### angle\_to\_vector2 ###
 
-`**static** func angle_to_vector2(angle: float) -> Vector2`
+> **static** func angle_to_vector2(angle: float) -> Vector2
 
 Returns a directional vector from the given orientation angle.
  

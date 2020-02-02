@@ -39,7 +39,7 @@ The coefficient to calculate how fast the separation strength decays with distan
 
 ### \_report\_neighbor ###
 
-`**virtual** func _report_neighbor(neighbor: GSTSteeringAgent) -> bool`
+> **virtual** func _report_neighbor(neighbor: GSTSteeringAgent) -> bool
 
 Callback for the proximity to call when finding neighbors. Determines the amount of
  acceleration that `neighbor` imposes based on its distance from the owner agent.

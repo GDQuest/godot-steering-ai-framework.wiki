@@ -20,7 +20,7 @@ int | func _find_neighbors(callback: FuncRef) -> int
 
 ### \_find\_neighbors ###
 
-`**virtual** func _find_neighbors(callback: FuncRef) -> int`
+> **virtual** func _find_neighbors(callback: FuncRef) -> int
 
 Returns a number of neighbors based on a `callback` function.
 

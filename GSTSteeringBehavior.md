@@ -47,7 +47,7 @@ The AI agent on which the steering behavior bases its calculations.
 
 ### calculate\_steering ###
 
-`func calculate_steering(acceleration: GSTTargetAcceleration) -> GSTTargetAcceleration`
+> func calculate_steering(acceleration: GSTTargetAcceleration) -> GSTTargetAcceleration
 
 Returns the `acceleration` modified with the behavior's desired amount of
  acceleration.

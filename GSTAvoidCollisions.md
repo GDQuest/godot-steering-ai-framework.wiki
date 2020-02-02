@@ -20,7 +20,7 @@ bool | func _report_neighbor(neighbor: GSTSteeringAgent) -> bool
 
 ### \_report\_neighbor ###
 
-`**virtual** func _report_neighbor(neighbor: GSTSteeringAgent) -> bool`
+> **virtual** func _report_neighbor(neighbor: GSTSteeringAgent) -> bool
 
 Callback for the proximity to call when finding neighbors. Keeps track of every `neighbor`
  that was found but only keeps the one the owning agent will most likely collide with.
