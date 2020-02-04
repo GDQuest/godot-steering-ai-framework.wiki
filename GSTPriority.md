@@ -44,13 +44,17 @@ If a behavior's acceleration is lower than this threshold, the container
 
 ### add ###
 
-> func add(behavior: GSTSteeringBehavior) -> void
+```gdscript
+func add(behavior: GSTSteeringBehavior) -> void
+```
 
 Appends a steering behavior as a child of this container.
 
 ### get\_behavior\_at ###
 
-> func get_behavior_at(index: int) -> GSTSteeringBehavior
+```gdscript
+func get_behavior_at(index: int) -> GSTSteeringBehavior
+```
 
 Returns the behavior at the position in the pool referred to by `index`, or
  `null` if no behavior was found.

@@ -32,9 +32,11 @@ Container to find neighbors of the agent and calculate group behavior.
 ## Method Descriptions ##
 
 
-### \_report\_neighbor ###
+### \_report\_neighbor <small>(virtual)</small> ###
 
-> **virtual** func _report_neighbor(neighbor: GSTSteeringAgent) -> bool
+```gdscript
+func _report_neighbor(neighbor: GSTSteeringAgent) -> bool
+```
 
 Internal callback for the behavior to define whether or not a member is
  relevant
