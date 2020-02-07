@@ -26,13 +26,17 @@ void | func _apply_steering(acceleration: GSTTargetAcceleration, delta: float) -
 
 ### MovementType ###
 
-{{< highlight gdscript  >}}const MovementType: Dictionary = {"COLLIDE":1,"POSITION":2,"SLIDE":0}{{< / highlight >}}
+```gdscript
+const MovementType: Dictionary = {"COLLIDE":1,"POSITION":2,"SLIDE":0}
+```
 
 ## Property Descriptions ##
 
 ### body ###
 
-{{< highlight gdscript  >}}var body: KinematicBody{{< / highlight >}}
+```gdscript
+var body: KinematicBody
+```
 
 Setter | _set_body
 
@@ -40,7 +44,9 @@ The KinematicBody to keep track of
 
 ### movement\_type ###
 
-{{< highlight gdscript  >}}var movement_type: int{{< / highlight >}}
+```gdscript
+var movement_type: int
+```
 
 The type of movement the body executes
 
@@ -48,6 +54,8 @@ The type of movement the body executes
 
 ### \_apply\_steering <small>(virtual)</small> ###
 
-{{< highlight gdscript  >}}func _apply_steering(acceleration: GSTTargetAcceleration, delta: float) -> void{{< / highlight >}}
+```gdscript
+func _apply_steering(acceleration: GSTTargetAcceleration, delta: float) -> void
+```
 
 Moves the agent's `body` by target `acceleration`.

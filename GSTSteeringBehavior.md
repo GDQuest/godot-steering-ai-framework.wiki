@@ -31,13 +31,17 @@ void | func calculate_steering(acceleration: GSTTargetAcceleration) -> void
 
 ### is\_enabled ###
 
-{{< highlight gdscript  >}}var is_enabled: bool{{< / highlight >}}
+```gdscript
+var is_enabled: bool
+```
 
 If `false`, all calculations return zero amounts of acceleration.
 
 ### agent ###
 
-{{< highlight gdscript  >}}var agent: GSTSteeringAgent{{< / highlight >}}
+```gdscript
+var agent: GSTSteeringAgent
+```
 
 The AI agent on which the steering behavior bases its calculations.
 
@@ -45,6 +49,8 @@ The AI agent on which the steering behavior bases its calculations.
 
 ### calculate\_steering ###
 
-{{< highlight gdscript  >}}func calculate_steering(acceleration: GSTTargetAcceleration) -> void{{< / highlight >}}
+```gdscript
+func calculate_steering(acceleration: GSTTargetAcceleration) -> void
+```
 
 Sets the `acceleration` with the behavior's desired amount of acceleration.

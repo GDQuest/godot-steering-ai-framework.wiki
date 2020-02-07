@@ -26,25 +26,33 @@ Type | Name
 
 ### path ###
 
-{{< highlight gdscript  >}}var path: GSTPath{{< / highlight >}}
+```gdscript
+var path: GSTPath
+```
 
 The path to follow and travel along.
 
 ### path\_offset ###
 
-{{< highlight gdscript  >}}var path_offset: float{{< / highlight >}}
+```gdscript
+var path_offset: float
+```
 
 The distance along the path to generate the next target position.
 
 ### is\_arrive\_enabled ###
 
-{{< highlight gdscript  >}}var is_arrive_enabled: bool{{< / highlight >}}
+```gdscript
+var is_arrive_enabled: bool
+```
 
 Whether to use `GSTArrive` behavior on an open path.
 
 ### prediction\_time ###
 
-{{< highlight gdscript  >}}var prediction_time: float{{< / highlight >}}
+```gdscript
+var prediction_time: float
+```
 
 The amount of time in the future to predict the owning agent's position along
  the path. Setting it to 0.0 will force non-predictive path following.

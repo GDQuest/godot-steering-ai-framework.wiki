@@ -29,13 +29,17 @@ float | func get_magnitude() -> float
 
 ### linear ###
 
-{{< highlight gdscript  >}}var linear: Vector3{{< / highlight >}}
+```gdscript
+var linear: Vector3
+```
 
 Linear acceleration
 
 ### angular ###
 
-{{< highlight gdscript  >}}var angular: float{{< / highlight >}}
+```gdscript
+var angular: float
+```
 
 Angular acceleration
 
@@ -43,24 +47,32 @@ Angular acceleration
 
 ### set\_zero ###
 
-{{< highlight gdscript  >}}func set_zero() -> void{{< / highlight >}}
+```gdscript
+func set_zero() -> void
+```
 
 Sets the linear and angular components to 0.
 
 ### add\_scaled\_accel ###
 
-{{< highlight gdscript  >}}func add_scaled_accel(accel: GSTTargetAcceleration, scalar: float) -> void{{< / highlight >}}
+```gdscript
+func add_scaled_accel(accel: GSTTargetAcceleration, scalar: float) -> void
+```
 
 Adds `accel`'s components, multiplied by `scalar`, to this one.
 
 ### get\_magnitude\_squared ###
 
-{{< highlight gdscript  >}}func get_magnitude_squared() -> float{{< / highlight >}}
+```gdscript
+func get_magnitude_squared() -> float
+```
 
 Returns the squared magnitude of the linear and angular components.
 
 ### get\_magnitude ###
 
-{{< highlight gdscript  >}}func get_magnitude() -> float{{< / highlight >}}
+```gdscript
+func get_magnitude() -> float
+```
 
 Returns the magnitude of the linear and angular components.

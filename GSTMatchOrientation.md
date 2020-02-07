@@ -28,25 +28,33 @@ Type | Name
 
 ### target ###
 
-{{< highlight gdscript  >}}var target: GSTAgentLocation{{< / highlight >}}
+```gdscript
+var target: GSTAgentLocation
+```
 
 The target orientation for the behavior to try and match rotations to.
 
 ### alignment\_tolerance ###
 
-{{< highlight gdscript  >}}var alignment_tolerance: float{{< / highlight >}}
+```gdscript
+var alignment_tolerance: float
+```
 
 The amount of distance in radians for the behavior to consider itself close
  enough to be matching the target agent's rotation.
 
 ### deceleration\_radius ###
 
-{{< highlight gdscript  >}}var deceleration_radius: float{{< / highlight >}}
+```gdscript
+var deceleration_radius: float
+```
 
 The amount of distance in radians from the goal to start slowing down.
 
 ### time\_to\_reach ###
 
-{{< highlight gdscript  >}}var time_to_reach: float = 0.1{{< / highlight >}}
+```gdscript
+var time_to_reach: float = 0.1
+```
 
 The amount of time to reach the target velocity

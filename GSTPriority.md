@@ -27,13 +27,17 @@ GSTSteeringBehavior | func get_behavior_at(index: int) -> GSTSteeringBehavior
 
 ### last\_selected\_index ###
 
-{{< highlight gdscript  >}}var last_selected_index: int{{< / highlight >}}
+```gdscript
+var last_selected_index: int
+```
 
 The index of the last behavior the container prioritized.
 
 ### zero\_threshold ###
 
-{{< highlight gdscript  >}}var zero_threshold: float{{< / highlight >}}
+```gdscript
+var zero_threshold: float
+```
 
 If a behavior's acceleration is lower than this threshold, the container
  considers it has an acceleration of zero.
@@ -42,13 +46,17 @@ If a behavior's acceleration is lower than this threshold, the container
 
 ### add ###
 
-{{< highlight gdscript  >}}func add(behavior: GSTSteeringBehavior) -> void{{< / highlight >}}
+```gdscript
+func add(behavior: GSTSteeringBehavior) -> void
+```
 
 Appends a steering behavior as a child of this container.
 
 ### get\_behavior\_at ###
 
-{{< highlight gdscript  >}}func get_behavior_at(index: int) -> GSTSteeringBehavior{{< / highlight >}}
+```gdscript
+func get_behavior_at(index: int) -> GSTSteeringBehavior
+```
 
 Returns the behavior at the position in the pool referred to by `index`, or
  `null` if no behavior was found.

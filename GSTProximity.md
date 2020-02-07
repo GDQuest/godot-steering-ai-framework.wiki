@@ -25,13 +25,17 @@ int | func _find_neighbors(callback: FuncRef) -> int
 
 ### agent ###
 
-{{< highlight gdscript  >}}var agent: GSTSteeringAgent{{< / highlight >}}
+```gdscript
+var agent: GSTSteeringAgent
+```
 
 The owning agent whose neighbors are found in the group
 
 ### agents ###
 
-{{< highlight gdscript  >}}var agents: Array{{< / highlight >}}
+```gdscript
+var agents: Array
+```
 
 The agents who are part of this group and could be potential neighbors
 
@@ -39,7 +43,9 @@ The agents who are part of this group and could be potential neighbors
 
 ### \_find\_neighbors <small>(virtual)</small> ###
 
-{{< highlight gdscript  >}}func _find_neighbors(callback: FuncRef) -> int{{< / highlight >}}
+```gdscript
+func _find_neighbors(callback: FuncRef) -> int
+```
 
 Returns a number of neighbors based on a `callback` function.
 

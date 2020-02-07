@@ -29,7 +29,9 @@ bool | func _report_neighbor(neighbor: GSTSteeringAgent) -> bool
 
 ### decay\_coefficient ###
 
-{{< highlight gdscript  >}}var decay_coefficient: float{{< / highlight >}}
+```gdscript
+var decay_coefficient: float
+```
 
 The coefficient to calculate how fast the separation strength decays with distance.
 
@@ -37,7 +39,9 @@ The coefficient to calculate how fast the separation strength decays with distan
 
 ### \_report\_neighbor <small>(virtual)</small> ###
 
-{{< highlight gdscript  >}}func _report_neighbor(neighbor: GSTSteeringAgent) -> bool{{< / highlight >}}
+```gdscript
+func _report_neighbor(neighbor: GSTSteeringAgent) -> bool
+```
 
 Callback for the proximity to call when finding neighbors. Determines the amount of
  acceleration that `neighbor` imposes based on its distance from the owner agent.

@@ -29,14 +29,18 @@ void | func _apply_steering(acceleration: GSTTargetAcceleration, delta: float) -
 
 ### calculate\_velocities ###
 
-{{< highlight gdscript  >}}var calculate_velocities: bool{{< / highlight >}}
+```gdscript
+var calculate_velocities: bool
+```
 
 If `true`, calculates linear and angular velocities based on the previous
  frame. When `false`, the user must keep those values updated.
 
 ### apply\_linear\_drag ###
 
-{{< highlight gdscript  >}}var apply_linear_drag: bool{{< / highlight >}}
+```gdscript
+var apply_linear_drag: bool
+```
 
 If `true` and `calculate_velocities` is true, interpolates
  the current linear velocity towards 0 by the `linear_drag_percentage` value.
@@ -44,7 +48,9 @@ If `true` and `calculate_velocities` is true, interpolates
 
 ### apply\_angular\_drag ###
 
-{{< highlight gdscript  >}}var apply_angular_drag: bool{{< / highlight >}}
+```gdscript
+var apply_angular_drag: bool
+```
 
 If `true` and `calculate_velocities` is true, interpolates
  the current angular velocity towards 0 by the `angular_drag_percentage` value.
@@ -52,7 +58,9 @@ If `true` and `calculate_velocities` is true, interpolates
 
 ### linear\_drag\_percentage ###
 
-{{< highlight gdscript  >}}var linear_drag_percentage: float{{< / highlight >}}
+```gdscript
+var linear_drag_percentage: float
+```
 
 The percentage between the current linear velocity and 0 to interpolate by if
  `calculate_velocities` and `apply_linear_drag` are true.
@@ -60,7 +68,9 @@ The percentage between the current linear velocity and 0 to interpolate by if
 
 ### angular\_drag\_percentage ###
 
-{{< highlight gdscript  >}}var angular_drag_percentage: float{{< / highlight >}}
+```gdscript
+var angular_drag_percentage: float
+```
 
 The percentage between the current angular velocity and 0 to interpolate by if
  `calculate_velocities` and `apply_angular_drag` are true.
@@ -70,6 +80,8 @@ The percentage between the current angular velocity and 0 to interpolate by if
 
 ### \_apply\_steering <small>(virtual)</small> ###
 
-{{< highlight gdscript  >}}func _apply_steering(acceleration: GSTTargetAcceleration, delta: float) -> void{{< / highlight >}}
+```gdscript
+func _apply_steering(acceleration: GSTTargetAcceleration, delta: float) -> void
+```
 
 Moves the agent's body by target `acceleration`.

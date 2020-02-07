@@ -25,7 +25,9 @@ void | func _apply_steering(acceleration: GSTTargetAcceleration, delta: float) -
 
 ### body ###
 
-{{< highlight gdscript  >}}var body: RigidBody{{< / highlight >}}
+```gdscript
+var body: RigidBody
+```
 
 Setter | _set_body
 
@@ -35,6 +37,8 @@ The RigidBody to keep track of
 
 ### \_apply\_steering <small>(virtual)</small> ###
 
-{{< highlight gdscript  >}}func _apply_steering(acceleration: GSTTargetAcceleration, delta: float) -> void{{< / highlight >}}
+```gdscript
+func _apply_steering(acceleration: GSTTargetAcceleration, delta: float) -> void
+```
 
 Moves the agent's `body` by target `acceleration`.

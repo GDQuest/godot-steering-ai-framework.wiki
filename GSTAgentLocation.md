@@ -24,12 +24,16 @@ Type | Name
 
 ### position ###
 
-{{< highlight gdscript  >}}var position: Vector3{{< / highlight >}}
+```gdscript
+var position: Vector3
+```
 
 The agent's position in space.
 
 ### orientation ###
 
-{{< highlight gdscript  >}}var orientation: float{{< / highlight >}}
+```gdscript
+var orientation: float
+```
 
 The agent's orientation on its Y axis rotation.

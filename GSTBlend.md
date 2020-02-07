@@ -26,13 +26,17 @@ Dictionary | func get_behavior_at(index: int) -> Dictionary
 
 ### add ###
 
-{{< highlight gdscript  >}}func add(behavior: GSTSteeringBehavior, weight: float) -> void{{< / highlight >}}
+```gdscript
+func add(behavior: GSTSteeringBehavior, weight: float) -> void
+```
 
 Appends a behavior to the internal array along with its `weight`.
 
 ### get\_behavior\_at ###
 
-{{< highlight gdscript  >}}func get_behavior_at(index: int) -> Dictionary{{< / highlight >}}
+```gdscript
+func get_behavior_at(index: int) -> Dictionary
+```
 
 Returns the behavior at the specified `index`, or an empty `Dictionary` if
  none was found.
