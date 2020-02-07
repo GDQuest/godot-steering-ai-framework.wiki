@@ -23,16 +23,15 @@ Type | Name
 
 ## Property Descriptions ##
 
-
 ### target ###
 
-`var target: GSTSteeringAgent`
+{{< highlight gdscript  >}}var target: GSTSteeringAgent{{< / highlight >}}
 
 The target agent that the behavior is trying to intercept.
 
 ### predict\_time\_max ###
 
-`var predict_time_max: float`
+{{< highlight gdscript  >}}var predict_time_max: float{{< / highlight >}}
 
 The maximum amount of time in the future the behavior predicts the target's
  location.

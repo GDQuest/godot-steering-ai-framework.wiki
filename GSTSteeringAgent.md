@@ -32,59 +32,58 @@ Type | Name
 
 ## Property Descriptions ##
 
-
 ### zero\_linear\_speed\_threshold ###
 
-`var zero_linear_speed_threshold: float`
+{{< highlight gdscript  >}}var zero_linear_speed_threshold: float{{< / highlight >}}
 
 The amount of velocity to be considered effectively not moving.
 
 ### linear\_speed\_max ###
 
-`var linear_speed_max: float`
+{{< highlight gdscript  >}}var linear_speed_max: float{{< / highlight >}}
 
 The maximum speed at which the agent can move.
 
 ### linear\_acceleration\_max ###
 
-`var linear_acceleration_max: float`
+{{< highlight gdscript  >}}var linear_acceleration_max: float{{< / highlight >}}
 
 The maximum amount of acceleration that any behavior can apply to the agent.
 
 ### angular\_speed\_max ###
 
-`var angular_speed_max: float`
+{{< highlight gdscript  >}}var angular_speed_max: float{{< / highlight >}}
 
 The maximum amount of angular speed at which the agent can rotate.
 
 ### angular\_acceleration\_max ###
 
-`var angular_acceleration_max: float`
+{{< highlight gdscript  >}}var angular_acceleration_max: float{{< / highlight >}}
 
 The maximum amount of angular acceleration that any behavior can apply to an
  agent.
 
 ### linear\_velocity ###
 
-`var linear_velocity: Vector3`
+{{< highlight gdscript  >}}var linear_velocity: Vector3{{< / highlight >}}
 
 Current velocity of the agent.
 
 ### angular\_velocity ###
 
-`var angular_velocity: float`
+{{< highlight gdscript  >}}var angular_velocity: float{{< / highlight >}}
 
 Current angular velocity of the agent.
 
 ### bounding\_radius ###
 
-`var bounding_radius: float`
+{{< highlight gdscript  >}}var bounding_radius: float{{< / highlight >}}
 
 The radius of the sphere that approximates the agent's size in space.
 
 ### is\_tagged ###
 
-`var is_tagged: bool`
+{{< highlight gdscript  >}}var is_tagged: bool{{< / highlight >}}
 
 Used internally by group behaviors and proximities to mark the agent as already
  considered.

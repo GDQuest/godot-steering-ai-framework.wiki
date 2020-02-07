@@ -23,21 +23,17 @@ int | func _find_neighbors(callback: FuncRef) -> int
 
 ## Property Descriptions ##
 
-
 ### radius ###
 
-`var radius: float`
+{{< highlight gdscript  >}}var radius: float{{< / highlight >}}
 
 The radius around the owning agent to find neighbors in
 
 ## Method Descriptions ##
 
-
 ### \_find\_neighbors <small>(virtual)</small> ###
 
-```gdscript
-func _find_neighbors(callback: FuncRef) -> int
-```
+{{< highlight gdscript  >}}func _find_neighbors(callback: FuncRef) -> int{{< / highlight >}}
 
 Returns a number of neighbors based on a `callback` function.
 

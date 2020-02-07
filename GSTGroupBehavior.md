@@ -22,21 +22,17 @@ bool | func _report_neighbor(neighbor: GSTSteeringAgent) -> bool
 
 ## Property Descriptions ##
 
-
 ### proximity ###
 
-`var proximity: GSTProximity`
+{{< highlight gdscript  >}}var proximity: GSTProximity{{< / highlight >}}
 
 Container to find neighbors of the agent and calculate group behavior.
 
 ## Method Descriptions ##
 
-
 ### \_report\_neighbor <small>(virtual)</small> ###
 
-```gdscript
-func _report_neighbor(neighbor: GSTSteeringAgent) -> bool
-```
+{{< highlight gdscript  >}}func _report_neighbor(neighbor: GSTSteeringAgent) -> bool{{< / highlight >}}
 
 Internal callback for the behavior to define whether or not a member is
  relevant

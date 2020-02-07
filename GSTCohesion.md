@@ -17,12 +17,9 @@ bool | func _report_neighbor(neighbor: GSTSteeringAgent) -> bool
 
 ## Method Descriptions ##
 
-
 ### \_report\_neighbor <small>(virtual)</small> ###
 
-```gdscript
-func _report_neighbor(neighbor: GSTSteeringAgent) -> bool
-```
+{{< highlight gdscript  >}}func _report_neighbor(neighbor: GSTSteeringAgent) -> bool{{< / highlight >}}
 
 Callback for the proximity to call when finding neighbors. Adds `neighbor`'s position
  to the center of mass of the group.

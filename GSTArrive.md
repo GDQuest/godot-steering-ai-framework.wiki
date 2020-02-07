@@ -25,28 +25,27 @@ Type | Name
 
 ## Property Descriptions ##
 
-
 ### target ###
 
-`var target: GSTAgentLocation`
+{{< highlight gdscript  >}}var target: GSTAgentLocation{{< / highlight >}}
 
 Target agent to arrive to.
 
 ### arrival\_tolerance ###
 
-`var arrival_tolerance: float`
+{{< highlight gdscript  >}}var arrival_tolerance: float{{< / highlight >}}
 
 Distance from the target for the agent to be considered successfully
  arrived.
 
 ### deceleration\_radius ###
 
-`var deceleration_radius: float`
+{{< highlight gdscript  >}}var deceleration_radius: float{{< / highlight >}}
 
 Distance from the target for the agent to begin slowing down.
 
 ### time\_to\_reach ###
 
-`var time_to_reach: float`
+{{< highlight gdscript  >}}var time_to_reach: float{{< / highlight >}}
 
 Represents the time it takes to change acceleration.

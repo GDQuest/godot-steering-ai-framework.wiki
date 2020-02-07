@@ -22,15 +22,14 @@ Type | Name
 
 ## Property Descriptions ##
 
-
 ### position ###
 
-`var position: Vector3`
+{{< highlight gdscript  >}}var position: Vector3{{< / highlight >}}
 
 The agent's position in space.
 
 ### orientation ###
 
-`var orientation: float`
+{{< highlight gdscript  >}}var orientation: float{{< / highlight >}}
 
 The agent's orientation on its Y axis rotation.

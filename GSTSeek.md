@@ -22,9 +22,8 @@ Type | Name
 
 ## Property Descriptions ##
 
-
 ### target ###
 
-`var target: GSTAgentLocation`
+{{< highlight gdscript  >}}var target: GSTAgentLocation{{< / highlight >}}
 
 The target that the behavior aims to move the agent to.

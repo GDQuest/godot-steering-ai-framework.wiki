@@ -29,3 +29,9 @@
   - [[GSTProximity]]
   - [[GSTRadiusProximity]]
   - [[GSTInfiniteProximity]]
+* Specialized Agents
+  - [[GSTSpecializedAgent]]
+  - [[GSTKinematicBody2DAgent]]
+  - [[GSTKinematicBodyAgent]]
+  - [[GSTRigidBody2DAgent]]
+  - [[GSTRigidBodyAgent]]

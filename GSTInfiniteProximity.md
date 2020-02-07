@@ -17,12 +17,9 @@ int | func _find_neighbors(callback: FuncRef) -> int
 
 ## Method Descriptions ##
 
-
 ### \_find\_neighbors <small>(virtual)</small> ###
 
-```gdscript
-func _find_neighbors(callback: FuncRef) -> int
-```
+{{< highlight gdscript  >}}func _find_neighbors(callback: FuncRef) -> int{{< / highlight >}}
 
 Returns a number of neighbors based on a `callback` function.
 

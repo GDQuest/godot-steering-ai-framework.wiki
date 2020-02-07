@@ -15,19 +15,20 @@ Type | Name
 Vector3 | func clampedv3(vector: Vector3, limit: float) -> Vector3
 float | func vector3_to_angle(vector: Vector3) -> float
 Vector2 | func angle_to_vector2(angle: float) -> Vector2
+Vector2 | func to_vector2(vector: Vector3) -> Vector2
+Vector3 | func to_vector3(vector: Vector2) -> Vector3
 
 ## Method Descriptions ##
 
-
 ### clampedv3 <small>(static)</small> ###
 
-`func clampedv3(vector: Vector3, limit: float) -> Vector3`
+{{< highlight gdscript  >}}func clampedv3(vector: Vector3, limit: float) -> Vector3{{< / highlight >}}
 
 Returns the `vector` with its length capped to `limit`.
 
 ### vector3\_to\_angle <small>(static)</small> ###
 
-`func vector3_to_angle(vector: Vector3) -> float`
+{{< highlight gdscript  >}}func vector3_to_angle(vector: Vector3) -> float{{< / highlight >}}
 
 Returns an angle in radians between the positive X axis and the `vector`.
 
@@ -36,9 +37,21 @@ Returns an angle in radians between the positive X axis and the `vector`.
 
 ### angle\_to\_vector2 <small>(static)</small> ###
 
-`func angle_to_vector2(angle: float) -> Vector2`
+{{< highlight gdscript  >}}func angle_to_vector2(angle: float) -> Vector2{{< / highlight >}}
 
 Returns a directional vector from the given orientation angle.
  
  This assumes orientation for 2D agents or 3D agents that are upright and
  rotate around the Y axis.
+
+### to\_vector2 <small>(static)</small> ###
+
+{{< highlight gdscript  >}}func to_vector2(vector: Vector3) -> Vector2{{< / highlight >}}
+
+Returns a vector2 with `vector`'s x and y components.
+
+### to\_vector3 <small>(static)</small> ###
+
+{{< highlight gdscript  >}}func to_vector3(vector: Vector2) -> Vector3{{< / highlight >}}
+
+Returns a vector3 with `vector`'s x and y components and 0 in z.

@@ -17,12 +17,9 @@ bool | func _report_neighbor(neighbor: GSTSteeringAgent) -> bool
 
 ## Method Descriptions ##
 
-
 ### \_report\_neighbor <small>(virtual)</small> ###
 
-```gdscript
-func _report_neighbor(neighbor: GSTSteeringAgent) -> bool
-```
+{{< highlight gdscript  >}}func _report_neighbor(neighbor: GSTSteeringAgent) -> bool{{< / highlight >}}
 
 Callback for the proximity to call when finding neighbors. Keeps track of every `neighbor`
  that was found but only keeps the one the owning agent will most likely collide with.
