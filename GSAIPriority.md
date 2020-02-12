@@ -1,8 +1,8 @@
 <!-- Auto-generated from JSON by GDScript docs maker. Do not edit this document directly. -->
 
-# GSTPriority #
+# GSAIPriority #
 
-**Extends:** GSTSteeringBehavior
+**Extends:** GSAISteeringBehavior
 
 ## Description ##
 
@@ -20,8 +20,8 @@ float | zero_threshold
 
 Type | Name
  --- | --- 
-void | func add(behavior: GSTSteeringBehavior) -> void
-GSTSteeringBehavior | func get_behavior_at(index: int) -> GSTSteeringBehavior
+void | func add(behavior: GSAISteeringBehavior) -> void
+GSAISteeringBehavior | func get_behavior_at(index: int) -> GSAISteeringBehavior
 
 ## Property Descriptions ##
 
@@ -47,7 +47,7 @@ If a behavior's acceleration is lower than this threshold, the container
 ### add ###
 
 ```gdscript
-func add(behavior: GSTSteeringBehavior) -> void
+func add(behavior: GSAISteeringBehavior) -> void
 ```
 
 Appends a steering behavior as a child of this container.
@@ -55,7 +55,7 @@ Appends a steering behavior as a child of this container.
 ### get\_behavior\_at ###
 
 ```gdscript
-func get_behavior_at(index: int) -> GSTSteeringBehavior
+func get_behavior_at(index: int) -> GSAISteeringBehavior
 ```
 
 Returns the behavior at the position in the pool referred to by `index`, or

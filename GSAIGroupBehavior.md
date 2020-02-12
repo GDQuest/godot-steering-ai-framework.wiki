@@ -1,8 +1,8 @@
 <!-- Auto-generated from JSON by GDScript docs maker. Do not edit this document directly. -->
 
-# GSTGroupBehavior #
+# GSAIGroupBehavior #
 
-**Extends:** GSTSteeringBehavior
+**Extends:** GSAISteeringBehavior
 
 ## Description ##
 
@@ -12,20 +12,20 @@ Base type for group-based steering behaviors.
 
 Type | Name
  --- | --- 
-GSTProximity | proximity
+GSAIProximity | proximity
 
 ## Methods ##
 
 Type | Name
  --- | --- 
-bool | func _report_neighbor(neighbor: GSTSteeringAgent) -> bool
+bool | func _report_neighbor(_neighbor: GSAISteeringAgent) -> bool
 
 ## Property Descriptions ##
 
 ### proximity ###
 
 ```gdscript
-var proximity: GSTProximity
+var proximity: GSAIProximity
 ```
 
 Container to find neighbors of the agent and calculate group behavior.
@@ -35,7 +35,7 @@ Container to find neighbors of the agent and calculate group behavior.
 ### \_report\_neighbor <small>(virtual)</small> ###
 
 ```gdscript
-func _report_neighbor(neighbor: GSTSteeringAgent) -> bool
+func _report_neighbor(_neighbor: GSAISteeringAgent) -> bool
 ```
 
 Internal callback for the behavior to define whether or not a member is

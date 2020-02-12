@@ -1,8 +1,8 @@
 <!-- Auto-generated from JSON by GDScript docs maker. Do not edit this document directly. -->
 
-# GSTAvoidCollisions #
+# GSAIAvoidCollisions #
 
-**Extends:** GSTGroupBehavior
+**Extends:** GSAIGroupBehavior
 
 ## Description ##
 
@@ -13,14 +13,14 @@ Steers the agent to avoid obstacles in its path. Approximates obstacles as
 
 Type | Name
  --- | --- 
-bool | func _report_neighbor(neighbor: GSTSteeringAgent) -> bool
+bool | func _report_neighbor(neighbor: GSAISteeringAgent) -> bool
 
 ## Method Descriptions ##
 
 ### \_report\_neighbor <small>(virtual)</small> ###
 
 ```gdscript
-func _report_neighbor(neighbor: GSTSteeringAgent) -> bool
+func _report_neighbor(neighbor: GSAISteeringAgent) -> bool
 ```
 
 Callback for the proximity to call when finding neighbors. Keeps track of every `neighbor`

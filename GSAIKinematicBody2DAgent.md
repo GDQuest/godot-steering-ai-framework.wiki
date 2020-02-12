@@ -1,8 +1,8 @@
 <!-- Auto-generated from JSON by GDScript docs maker. Do not edit this document directly. -->
 
-# GSTKinematicBody2DAgent #
+# GSAIKinematicBody2DAgent #
 
-**Extends:** GSTSpecializedAgent
+**Extends:** GSAISpecializedAgent
 
 ## Description ##
 
@@ -20,7 +20,7 @@ int | movement_type
 
 Type | Name
  --- | --- 
-void | func _apply_steering(acceleration: GSTTargetAcceleration, delta: float) -> void
+void | func _apply_steering(acceleration: GSAITargetAcceleration, delta: float) -> void
 
 ## Enumerations ##
 
@@ -55,7 +55,7 @@ The type of movement the body executes
 ### \_apply\_steering <small>(virtual)</small> ###
 
 ```gdscript
-func _apply_steering(acceleration: GSTTargetAcceleration, delta: float) -> void
+func _apply_steering(acceleration: GSAITargetAcceleration, delta: float) -> void
 ```
 
 Moves the agent's `body` by target `acceleration`.

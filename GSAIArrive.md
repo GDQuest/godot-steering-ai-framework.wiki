@@ -1,8 +1,8 @@
 <!-- Auto-generated from JSON by GDScript docs maker. Do not edit this document directly. -->
 
-# GSTArrive #
+# GSAIArrive #
 
-**Extends:** GSTSteeringBehavior
+**Extends:** GSAISteeringBehavior
 
 ## Description ##
 
@@ -13,7 +13,7 @@ Calculates acceleration to take an agent to its target's location. The
 
 Type | Name
  --- | --- 
-GSTAgentLocation | target
+GSAIAgentLocation | target
 float | arrival_tolerance
 float | deceleration_radius
 float | time_to_reach
@@ -28,7 +28,7 @@ Type | Name
 ### target ###
 
 ```gdscript
-var target: GSTAgentLocation
+var target: GSAIAgentLocation
 ```
 
 Target agent to arrive to.

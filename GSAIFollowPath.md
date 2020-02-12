@@ -1,8 +1,8 @@
 <!-- Auto-generated from JSON by GDScript docs maker. Do not edit this document directly. -->
 
-# GSTFollowPath #
+# GSAIFollowPath #
 
-**Extends:** GSTArrive
+**Extends:** GSAIArrive
 
 ## Description ##
 
@@ -12,7 +12,7 @@ Produces a linear acceleration that moves the agent along the specified path.
 
 Type | Name
  --- | --- 
-GSTPath | path
+GSAIPath | path
 float | path_offset
 bool | is_arrive_enabled
 float | prediction_time
@@ -27,7 +27,7 @@ Type | Name
 ### path ###
 
 ```gdscript
-var path: GSTPath
+var path: GSAIPath
 ```
 
 The path to follow and travel along.
@@ -46,7 +46,7 @@ The distance along the path to generate the next target position.
 var is_arrive_enabled: bool
 ```
 
-Whether to use `GSTArrive` behavior on an open path.
+Whether to use `GSAIArrive` behavior on an open path.
 
 ### prediction\_time ###
 

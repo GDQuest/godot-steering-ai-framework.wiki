@@ -1,12 +1,13 @@
 <!-- Auto-generated from JSON by GDScript docs maker. Do not edit this document directly. -->
 
-# GSTFlee #
+# GSAILookWhereYouGo #
 
-**Extends:** GSTSeek
+**Extends:** GSAIMatchOrientation
 
 ## Description ##
 
-Calculates acceleration to take an agent directly away from a target agent.
+Calculates an angular acceleration to match an agent's orientation to its
+ direction of travel.
 
 ## Methods ##
 

@@ -1,6 +1,6 @@
 <!-- Auto-generated from JSON by GDScript docs maker. Do not edit this document directly. -->
 
-# GSTSteeringBehavior #
+# GSAISteeringBehavior #
 
 **Extends:** 
 
@@ -19,13 +19,13 @@ Base class for all steering behaviors.
 Type | Name
  --- | --- 
 bool | is_enabled
-GSTSteeringAgent | agent
+GSAISteeringAgent | agent
 
 ## Methods ##
 
 Type | Name
  --- | --- 
-void | func calculate_steering(acceleration: GSTTargetAcceleration) -> void
+void | func calculate_steering(acceleration: GSAITargetAcceleration) -> void
 
 ## Property Descriptions ##
 
@@ -40,7 +40,7 @@ If `false`, all calculations return zero amounts of acceleration.
 ### agent ###
 
 ```gdscript
-var agent: GSTSteeringAgent
+var agent: GSAISteeringAgent
 ```
 
 The AI agent on which the steering behavior bases its calculations.
@@ -50,7 +50,7 @@ The AI agent on which the steering behavior bases its calculations.
 ### calculate\_steering ###
 
 ```gdscript
-func calculate_steering(acceleration: GSTTargetAcceleration) -> void
+func calculate_steering(acceleration: GSAITargetAcceleration) -> void
 ```
 
 Sets the `acceleration` with the behavior's desired amount of acceleration.

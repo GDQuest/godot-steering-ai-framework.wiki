@@ -1,13 +1,13 @@
 <!-- Auto-generated from JSON by GDScript docs maker. Do not edit this document directly. -->
 
-# GSTSeparation #
+# GSAISeparation #
 
-**Extends:** GSTGroupBehavior
+**Extends:** GSAIGroupBehavior
 
 ## Description ##
 
 Calculates an acceleration that repels the agent from its neighbors in the
- given `GSTProximity`.
+ given `GSAIProximity`.
 
  The acceleration is an average based on all neighbors, multiplied by a
  strength decreasing by the inverse square law in relation to distance, and it
@@ -23,7 +23,7 @@ float | decay_coefficient
 
 Type | Name
  --- | --- 
-bool | func _report_neighbor(neighbor: GSTSteeringAgent) -> bool
+bool | func _report_neighbor(neighbor: GSAISteeringAgent) -> bool
 
 ## Property Descriptions ##
 
@@ -40,7 +40,7 @@ The coefficient to calculate how fast the separation strength decays with distan
 ### \_report\_neighbor <small>(virtual)</small> ###
 
 ```gdscript
-func _report_neighbor(neighbor: GSTSteeringAgent) -> bool
+func _report_neighbor(neighbor: GSAISteeringAgent) -> bool
 ```
 
 Callback for the proximity to call when finding neighbors. Determines the amount of

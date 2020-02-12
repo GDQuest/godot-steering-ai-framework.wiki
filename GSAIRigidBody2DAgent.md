@@ -1,8 +1,8 @@
 <!-- Auto-generated from JSON by GDScript docs maker. Do not edit this document directly. -->
 
-# GSTRigidBody2DAgent #
+# GSAIRigidBody2DAgent #
 
-**Extends:** GSTSpecializedAgent
+**Extends:** GSAISpecializedAgent
 
 ## Description ##
 
@@ -19,7 +19,7 @@ RigidBody2D | body
 
 Type | Name
  --- | --- 
-void | func _apply_steering(acceleration: GSTTargetAcceleration, delta: float) -> void
+void | func _apply_steering(acceleration: GSAITargetAcceleration, _delta: float) -> void
 
 ## Property Descriptions ##
 
@@ -38,7 +38,7 @@ The RigidBody2D to keep track of
 ### \_apply\_steering <small>(virtual)</small> ###
 
 ```gdscript
-func _apply_steering(acceleration: GSTTargetAcceleration, delta: float) -> void
+func _apply_steering(acceleration: GSAITargetAcceleration, _delta: float) -> void
 ```
 
 Moves the agent's `body` by target `acceleration`.

@@ -1,13 +1,12 @@
 <!-- Auto-generated from JSON by GDScript docs maker. Do not edit this document directly. -->
 
-# GSTLookWhereYouGo #
+# GSAIFlee #
 
-**Extends:** GSTMatchOrientation
+**Extends:** GSAISeek
 
 ## Description ##
 
-Calculates an angular acceleration to match an agent's orientation to its
- direction of travel.
+Calculates acceleration to take an agent directly away from a target agent.
 
 ## Methods ##
 

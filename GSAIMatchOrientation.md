@@ -1,8 +1,8 @@
 <!-- Auto-generated from JSON by GDScript docs maker. Do not edit this document directly. -->
 
-# GSTMatchOrientation #
+# GSAIMatchOrientation #
 
-**Extends:** GSTSteeringBehavior
+**Extends:** GSAISteeringBehavior
 
 ## Description ##
 
@@ -14,7 +14,7 @@ Calculates an angular acceleration to match an agent's orientation to that of
 
 Type | Name
  --- | --- 
-GSTAgentLocation | target
+GSAIAgentLocation | target
 float | alignment_tolerance
 float | deceleration_radius
 float | time_to_reach
@@ -29,7 +29,7 @@ Type | Name
 ### target ###
 
 ```gdscript
-var target: GSTAgentLocation
+var target: GSAIAgentLocation
 ```
 
 The target orientation for the behavior to try and match rotations to.

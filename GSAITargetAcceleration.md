@@ -1,6 +1,6 @@
 <!-- Auto-generated from JSON by GDScript docs maker. Do not edit this document directly. -->
 
-# GSTTargetAcceleration #
+# GSAITargetAcceleration #
 
 **Extends:** 
 
@@ -21,7 +21,7 @@ float | angular
 Type | Name
  --- | --- 
 void | func set_zero() -> void
-void | func add_scaled_accel(accel: GSTTargetAcceleration, scalar: float) -> void
+void | func add_scaled_accel(accel: GSAITargetAcceleration, scalar: float) -> void
 float | func get_magnitude_squared() -> float
 float | func get_magnitude() -> float
 
@@ -56,7 +56,7 @@ Sets the linear and angular components to 0.
 ### add\_scaled\_accel ###
 
 ```gdscript
-func add_scaled_accel(accel: GSTTargetAcceleration, scalar: float) -> void
+func add_scaled_accel(accel: GSAITargetAcceleration, scalar: float) -> void
 ```
 
 Adds `accel`'s components, multiplied by `scalar`, to this one.

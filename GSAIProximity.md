@@ -1,6 +1,6 @@
 <!-- Auto-generated from JSON by GDScript docs maker. Do not edit this document directly. -->
 
-# GSTProximity #
+# GSAIProximity #
 
 **Extends:** Reference
 
@@ -12,21 +12,21 @@ Base container type that stores data to find the neighbors of an agent.
 
 Type | Name
  --- | --- 
-GSTSteeringAgent | agent
+GSAISteeringAgent | agent
 Array | agents
 
 ## Methods ##
 
 Type | Name
  --- | --- 
-int | func _find_neighbors(callback: FuncRef) -> int
+int | func _find_neighbors(_callback: FuncRef) -> int
 
 ## Property Descriptions ##
 
 ### agent ###
 
 ```gdscript
-var agent: GSTSteeringAgent
+var agent: GSAISteeringAgent
 ```
 
 The owning agent whose neighbors are found in the group
@@ -44,7 +44,7 @@ The agents who are part of this group and could be potential neighbors
 ### \_find\_neighbors <small>(virtual)</small> ###
 
 ```gdscript
-func _find_neighbors(callback: FuncRef) -> int
+func _find_neighbors(_callback: FuncRef) -> int
 ```
 
 Returns a number of neighbors based on a `callback` function.

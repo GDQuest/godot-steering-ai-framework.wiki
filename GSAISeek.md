@@ -1,8 +1,8 @@
 <!-- Auto-generated from JSON by GDScript docs maker. Do not edit this document directly. -->
 
-# GSTSeek #
+# GSAISeek #
 
-**Extends:** GSTSteeringBehavior
+**Extends:** GSAISteeringBehavior
 
 ## Description ##
 
@@ -13,7 +13,7 @@ Calculates an acceleration to take an agent to a target agent's position
 
 Type | Name
  --- | --- 
-GSTAgentLocation | target
+GSAIAgentLocation | target
 
 ## Methods ##
 
@@ -25,7 +25,7 @@ Type | Name
 ### target ###
 
 ```gdscript
-var target: GSTAgentLocation
+var target: GSAIAgentLocation
 ```
 
 The target that the behavior aims to move the agent to.

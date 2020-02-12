@@ -1,8 +1,8 @@
 <!-- Auto-generated from JSON by GDScript docs maker. Do not edit this document directly. -->
 
-# GSTBlend #
+# GSAIBlend #
 
-**Extends:** GSTSteeringBehavior
+**Extends:** GSAISteeringBehavior
 
 ## Description ##
 
@@ -11,7 +11,7 @@ Blends multiple steering behaviors into one, and returns a weighted
 
  Stores the behaviors internally as dictionaries of the form
  {
- 	behavior : GSTSteeringBehavior,
+ 	behavior : GSAISteeringBehavior,
  	weight : float
  }
 
@@ -19,7 +19,7 @@ Blends multiple steering behaviors into one, and returns a weighted
 
 Type | Name
  --- | --- 
-void | func add(behavior: GSTSteeringBehavior, weight: float) -> void
+void | func add(behavior: GSAISteeringBehavior, weight: float) -> void
 Dictionary | func get_behavior_at(index: int) -> Dictionary
 
 ## Method Descriptions ##
@@ -27,7 +27,7 @@ Dictionary | func get_behavior_at(index: int) -> Dictionary
 ### add ###
 
 ```gdscript
-func add(behavior: GSTSteeringBehavior, weight: float) -> void
+func add(behavior: GSAISteeringBehavior, weight: float) -> void
 ```
 
 Appends a behavior to the internal array along with its `weight`.
