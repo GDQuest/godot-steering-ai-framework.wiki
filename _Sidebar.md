@@ -32,6 +32,6 @@
 * Specialized Agents
   - [[GSAISpecializedAgent]]
   - [[GSAIKinematicBody2DAgent]]
-  - [[GSAIKinematicBodyAgent]]
+  - [[GSAIKinematicBody3DAgent]]
   - [[GSAIRigidBody2DAgent]]
-  - [[GSAIRigidBodyAgent]]
+  - [[GSAIRigidBody3DAgent]]
